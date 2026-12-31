@@ -68,13 +68,13 @@
 <p align="center">
   <sub>DEVELOPMENT</sub>
   <br><br>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,html,css,tailwind&theme=dark" alt="Development technologies" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,laravel,html,css,tailwind&theme=dark" alt="Development technologies" />
 </p>
 
 <p align="center">
   <sub>DATABASE & TOOLS</sub>
   <br><br>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" alt="Databases and development tools" />
+  <img src="https://skillicons.dev/icons?i=mysql,supabase,git,github,vscode&theme=dark" alt="Databases and development tools" />
 </p>
 
 <br>
@@ -136,6 +136,83 @@
     </td>
   </tr>
 </table>
+
+<br>
+
+<!-- ==================== SELECTED WORK ==================== -->
+
+<h2 align="center">05 &nbsp; / &nbsp; SELECTED WORK</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>REACT · TYPESCRIPT · EXPRESS</code></p>
+      <h3><a href="https://github.com/njhbil/CegahScam">CegahScam</a></h3>
+      Checks suspicious numbers, chats, and screenshots, returns a risk score, and builds incident reports.
+      <br><br>
+      <a href="https://cegahscam.my.id/">Live site</a>
+    </td>
+    <td width="50%" valign="top">
+      <p><code>REACT · TYPESCRIPT · THREE.JS</code></p>
+      <h3><a href="https://github.com/njhbil/Trace">Trace</a></h3>
+      A UNESA campus tour with a draggable 3D map, a 14-stop route, and faculty pages.
+      <br><br>
+      <a href="https://trace-theta-sandy.vercel.app">Live site</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>NEXT.JS · TYPESCRIPT</code></p>
+      <h3><a href="https://github.com/njhbil/EduManage">EduManage</a></h3>
+      Nine lessons on education management with quizzes, references, and printable forms.
+      <br><br>
+      <a href="https://edu-manage-sand.vercel.app">Live site</a>
+    </td>
+    <td width="50%" valign="top">
+      <p><code>REACT · TYPESCRIPT</code></p>
+      <h3><a href="https://github.com/njhbil/JellyRushBussiness">Jelly Rush</a></h3>
+      A business simulation game: five levels of decisions that move your cash, stock, and reputation.
+      <br><br>
+      <a href="https://jelly-rush-bussiness.vercel.app">Live site</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>NEXT.JS · TYPESCRIPT</code></p>
+      <h3><a href="https://github.com/njhbil/dapur-dimsum">Dapur Dimsum</a></h3>
+      A reading-fluency game for kids, with 7 levels and microphone-based reading feedback.
+    </td>
+    <td width="50%" valign="top">
+      <p><code>REACT · EXPRESS · MYSQL</code></p>
+      <h3><a href="https://github.com/njhbil/costra">Costra</a></h3>
+      Multi-company platform with JWT sign-in and owner, admin, and staff roles.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><code>PHP · MYSQL</code></p>
+      <h3><a href="https://github.com/njhbil/ezrent">EzRent</a></h3>
+      Car rental management with booking, Midtrans payments, invoices, and user and admin dashboards.
+    </td>
+    <td width="50%" valign="top">
+      <p><code>LARAVEL · TAILWIND CSS</code></p>
+      <h3><a href="https://github.com/njhbil/Jelajah.in">Jelajah.in</a></h3>
+      Team project: a travel planner for Indonesia with daily itineraries and a budget estimate.
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub>
+    ALSO:
+    <a href="https://github.com/njhbil/OJOLOKA">OJOLOKA</a> (C++) ·
+    <a href="https://github.com/njhbil/SistemManajemenKaryawan">Hotel Employee Management</a> (Python, Tkinter) ·
+    <a href="https://github.com/njhbil/AI-Based-Deepfake-Detection-System">Deepfake Detection</a> (Python, TensorFlow) ·
+    <a href="https://github.com/njhbil/photobooth">Photo Booth</a> (JavaScript)
+    <br><br>
+    <a href="https://github.com/njhbil?tab=repositories">All repositories</a>
+  </sub>
+</p>
 
 <br>
 
